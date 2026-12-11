@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and local config
+.env
+
+# Generated data (recreated by running the scripts)
+data/raw/*.csv
+data/cleaned/*.csv
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
