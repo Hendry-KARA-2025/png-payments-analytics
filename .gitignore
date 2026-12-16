@@ -17,3 +17,4 @@ data/cleaned/*.csv
 .vscode/
 .DS_Store
 Thumbs.db
+dashboard/data/*.csv
